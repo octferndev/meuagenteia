@@ -10,19 +10,19 @@ Copie pelo botão no canto do bloco e troque cada pergunta entre colchetes pela 
 
 ```text
 PERGUNTA
-[O que quero descobrir?]
+[Melhor tomada de decisão baseando-se em tempo e conhecimento]
 
 PESQUISA
-[Que informações externas ou atuais preciso consultar?]
+[Quais projetos para uso próprio e compartilhamento eu posso desenvolver com linguagens de programação faceis.?]
 
 FONTES E EVIDÊNCIAS
 [Quais fontes sustentam a resposta? Há divergências?]
 
 CRITÉRIOS
 [O que realmente importa para a minha decisão?]
-- [critério 1]
-- [critério 2]
-- [critério 3]
+- [Tempo de apreendizado]
+- [Facilidade de execução]
+- [Facilidade de desenvolvimento]
 
 COMPARAÇÃO
 [Como as alternativas se comportam nos critérios definidos?]
