@@ -54,34 +54,46 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+# Minha experiência com IA e desenvolvimento de projetos
+
+### Qual tarefa da sua semana você escolheu e por que ela vale a pena?
+
+Escolhi organizar meu ambiente de programação no Windows e iniciar o desenvolvimento de ferramentas pessoais utilizando Python. Essa tarefa vale a pena porque quero transformar meus conhecimentos de programação em projetos reais, capazes de facilitar minhas atividades diárias, automatizar tarefas e serem compartilhados com outras pessoas. Também faz parte do meu planejamento de 90 dias para desenvolver meus próprios softwares e, futuramente, um agente de inteligência artificial integrado ao computador.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei dois modelos de comandos para utilizar a inteligência artificial como professora de programação e assistente de desenvolvimento. Mantive fixos os objetivos, a estrutura das instruções e a preferência por explicações práticas. O que muda a cada utilização é o projeto, a linguagem, as funcionalidades e as dificuldades encontradas.
 
-```text
-Cole aqui o seu primeiro atalho, já adaptado.
-```
+**Primeiro atalho — Professor de programação:**
 
-```text
-Cole aqui o seu segundo atalho, já adaptado.
-```
+Atue como meu professor particular de programação. Ensine Python e outras tecnologias por meio de exemplos práticos, explicações claras, exercícios e pequenos projetos. Considere que tenho conhecimento intermediário e utilizo Windows. Explique o funcionamento dos códigos, apresente possíveis erros e ensine como corrigi-los. Priorize aplicações pessoais, automações, ferramentas de produtividade e inteligência artificial.
+
+**Segundo atalho — Desenvolvedor de projetos:**
+
+Atue como meu assistente de desenvolvimento de software. Ajude-me a transformar ideias em aplicações funcionais utilizando principalmente Python. Analise os objetivos, indique as tecnologias necessárias, organize o projeto em etapas, apresente códigos explicados, instruções de instalação, execução e testes. Priorize soluções simples, eficientes e que possam evoluir posteriormente. Não afirme que algo foi implementado ou testado sem evidências.
 
 ### Minha Delegação
 
-```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
-```
+**Objetivo:** Desenvolver uma calculadora multifuncional para uso pessoal, com possibilidade de expansão e compartilhamento.
+
+**Contexto:** Tenho conhecimentos intermediários de programação, utilizo Windows e estou seguindo um planejamento de aprendizagem de 90 dias, dedicando aproximadamente uma hora por dia.
+
+**Recursos:** Python, Visual Studio Code, Streamlit, Git e GitHub.
+
+**Limites:** Priorizar ferramentas gratuitas, evitar tecnologias desnecessariamente complexas, organizar o código em módulos, explicar as funcionalidades e não considerar algo concluído sem realizar os testes necessários.
+
+**Critério de sucesso:** Desenvolver uma calculadora funcional, com interface intuitiva, operações matemáticas, porcentagens, conversões e histórico de cálculos, acompanhada de documentação para instalação e utilização.
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+O plano foi organizado em etapas para evitar desenvolver todas as funcionalidades simultaneamente. Antes de começar, ajustei o planejamento para utilizar Python como linguagem principal, trabalhar com tecnologias compatíveis com Windows e priorizar projetos pequenos antes de desenvolver meu agente de IA. Também organizei minha rotina diária em 15 minutos de estudo, 35 minutos de prática e 10 minutos de revisão. A intenção é desenvolver cada projeto gradualmente, realizando testes e documentando os resultados.
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+O resultado esperado é uma aplicação funcional que possa ser utilizada no computador e posteriormente compartilhada com outras pessoas. Antes de considerar o projeto concluído, pretendo verificar se os cálculos estão corretos, se os campos funcionam adequadamente, se os erros de entrada são tratados, se o histórico está funcionando e se a interface é fácil de utilizar. Também pretendo testar diferentes situações para identificar possíveis problemas e realizar os ajustes necessários.
 
 ### Como Foi para Você
 
-_Conte em poucas linhas o que mudou no seu dia a dia._
+A utilização da inteligência artificial tornou meu planejamento de aprendizagem mais organizado e direcionado. Consegui transformar uma ideia ampla, que era aprender a desenvolver meus próprios softwares, em etapas práticas e projetos específicos. Percebi que a IA pode ser utilizada não apenas para esclarecer dúvidas, mas também como ferramenta de apoio ao planejamento, desenvolvimento, documentação e correção de programas. Isso me ajuda a aproveitar melhor meu tempo e concentrar meus esforços na construção de soluções que realmente tenham utilidade no meu cotidiano.
+
+**Observação:** Os resultados descritos representam objetivos e critérios de verificação do projeto, não testes já realizados.
